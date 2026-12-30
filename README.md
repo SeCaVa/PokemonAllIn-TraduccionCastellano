@@ -7,7 +7,7 @@ creado por **Chris Piché**, en el que los casinos y los minijuegos de apuestas 
 > Este parche **solo traduce los textos y los gráficos con texto** y hace los ajustes imprescindibles para que el
 > castellano quepa y se vea bien. Si te gusta el juego, apoya al autor original.
 
-**Versión actual: v0.3** (sobre Pokémon All In v1.0).
+**Versión actual: v0.4** (sobre Pokémon All In v1.0).
 
 ## Cómo jugar
 
@@ -15,7 +15,7 @@ creado por **Chris Piché**, en el que los casinos y los minijuegos de apuestas 
 2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
 3. Aplica el parche **directamente sobre el Emerald** con el [parcheador web](https://secava.github.io/secava-parcheador/)
    o con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No hace falta tener antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `F9E70C99`.
+4. La ROM resultante debe dar CRC32 `EE8430DA`.
 
 ## Qué está traducido
 
